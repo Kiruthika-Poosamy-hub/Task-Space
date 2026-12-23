@@ -1,0 +1,17 @@
+services:
+  todo_backend:
+    build:
+      context: .
+    container_name: kiruthika_todo_backend
+    restart: unless-stopped
+    ports:
+      - "5000:5000"
+    environment:
+      MONGO_URI: mongodb://kiruthika_todo_db:27017/todo_database
+    networks:
+      - todo_network
+
+networks:
+  todo_network:
+    external: true
+    name: kiruthika_todo_backend_default
