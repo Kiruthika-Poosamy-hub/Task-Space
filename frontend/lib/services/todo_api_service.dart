@@ -3,7 +3,7 @@ import 'package:dio/dio.dart';
 import '../models/todo_model.dart';
 
 class TodoApiService {
-  final String baseUrl = 'http://10.0.2.2:5000';
+  final String baseUrl = 'http://10.197.19.167:5000';
   final Dio dio = Dio();
 
   Future<List<TodoModel>> getTodoArray() async {

@@ -300,3 +300,23 @@ docker compose down
 
 
 Note: Docker Compose does not create or start MongoDB automatically.
+
+## Application Screenshots
+
+### 1. Splash Screen
+![Splash Screen](frontend/assets/screenshots/1_splash_screen.jpeg)
+
+### 2. Home Screen
+![Home Screen](frontend/assets/screenshots/2_home_screen.jpeg)
+
+### 3. Create Task
+![Create Task](frontend/assets/screenshots/3_create_screen.jpeg)
+
+### 4. Task List
+![Task List](frontend/assets/screenshots/4_task_list_screen.jpeg)
+
+### 5. Update Task
+![Update Task](frontend/assets/screenshots/5_update_screen.jpeg)
+
+### 6. Delete Task
+![Delete Task](frontend/assets/screenshots/6_delete_screen.jpeg)

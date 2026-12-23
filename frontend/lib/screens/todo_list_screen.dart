@@ -74,7 +74,7 @@ class _TodoListScreenState extends State<TodoListScreen> {
       }
 
       setState(() {
-        todoArray.add(createdTodo);
+        todoArray.insert(0, createdTodo);
       });
     } catch (error) {
       debugPrint('Create todo error: $error');
